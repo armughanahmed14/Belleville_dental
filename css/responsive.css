@@ -1,0 +1,723 @@
+
+/* =====================================
+   BELLEVILLE DENTAL - RESPONSIVE CSS
+===================================== */
+
+/* Tablets and smaller laptops */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        padding-top: 15px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px 0 !important;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        margin-top: 40px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+}
+
+/* Mobile Screens */
+
+@media (max-width: 767px) {
+
+    .top-header {
+        font-size: 11px;
+    }
+
+    .logo-name {
+        font-size: 18px;
+    }
+
+    .hero-section {
+        padding: 50px 0;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-features {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .hero-image img {
+        height: 270px;
+    }
+
+    .section-padding {
+        padding: 55px 0;
+    }
+
+    .section-heading {
+        font-size: 28px;
+    }
+
+    .section-description {
+        font-size: 13px;
+    }
+
+    .care-banner h2 {
+        font-size: 27px;
+    }
+
+    .main-footer {
+        padding-top: 45px;
+    }
+
+}
+
+/* Very Small Mobile Screens */
+
+@media (max-width: 400px) {
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-features {
+        gap: 15px;
+    }
+
+    .hero-features strong {
+        font-size: 14px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =====================================
+   PROFESSIONAL EDUCATION RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+
+    .inner-page-banner {
+        padding: 60px 15px;
+    }
+
+    .professional-image {
+        height: 320px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .inner-page-banner h1 {
+        font-size: 33px;
+    }
+
+    .inner-page-banner p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .professional-intro {
+        text-align: center;
+    }
+
+    .professional-image {
+        height: 260px;
+    }
+
+    .education-card {
+        padding: 25px 20px;
+    }
+
+    .course-box {
+        padding: 22px;
+    }
+
+    .document-card {
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* =====================================
+   PATIENT EDUCATION RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+
+    .patient-image {
+        height: 320px;
+    }
+
+    .patient-card {
+        padding: 24px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .patient-intro {
+        text-align: center;
+    }
+
+    .patient-image {
+        height: 260px;
+    }
+
+    .patient-card {
+        padding: 25px 20px;
+    }
+
+    .hygiene-box {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .hygiene-number {
+        font-size: 23px;
+    }
+
+    .dental-notice h2 {
+        font-size: 27px;
+    }
+
+    .dental-notice p {
+        font-size: 13px;
+    }
+
+}
+
+/* =========================================
+   PHASE 5 - PRODUCTS RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .products-hero {
+        padding: 60px 20px;
+    }
+
+    .products-intro {
+        padding: 55px 0;
+    }
+
+    .products-list-section,
+    .products-tips-section {
+        padding: 55px 0;
+    }
+
+    .products-intro-box {
+        margin-top: 10px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .products-hero {
+        padding: 50px 15px;
+    }
+
+    .products-hero h1 {
+        font-size: 32px;
+    }
+
+    .products-hero p {
+        font-size: 14px;
+    }
+
+    .products-intro h2 {
+        font-size: 25px;
+    }
+
+    .products-heading h2 {
+        font-size: 27px;
+    }
+
+    .dental-product-image {
+        height: 165px;
+    }
+
+    .dental-product-content p {
+        min-height: auto;
+    }
+
+    .products-contact-banner h2 {
+        font-size: 24px;
+    }
+
+    .products-notice {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .products-label {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .products-hero h1 {
+        font-size: 28px;
+    }
+
+    .dental-product-content {
+        padding: 20px;
+    }
+
+    .products-intro-box {
+        padding: 25px 18px;
+    }
+
+}
+
+
+
+/* ==============================
+   PHASE 6 - GALLERY RESPONSIVE
+============================== */
+
+@media (max-width: 991px) {
+
+    .gallery-hero {
+        padding: 60px 0;
+    }
+
+    .gallery-intro {
+        padding: 55px 0;
+    }
+
+    .gallery-intro-image img {
+        height: 300px;
+    }
+
+    .gallery-intro-content h2,
+    .gallery-section-heading h2 {
+        font-size: 28px;
+    }
+
+    .gallery-main-section {
+        padding: 60px 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .gallery-hero {
+        padding: 45px 15px;
+    }
+
+    .gallery-hero h1 {
+        font-size: 32px;
+    }
+
+    .gallery-hero p {
+        font-size: 14px;
+    }
+
+    .gallery-intro {
+        padding: 45px 0;
+    }
+
+    .gallery-intro-image img {
+        height: 240px;
+    }
+
+    .gallery-intro-content h2,
+    .gallery-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .gallery-main-section {
+        padding: 45px 0;
+    }
+
+    .gallery-card img {
+        height: 220px;
+    }
+
+    .gallery-message-section {
+        padding: 45px 0;
+    }
+
+    .gallery-message {
+        padding: 35px 18px;
+    }
+
+    .gallery-message h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+
+/* ==============================
+   PHASE 7 - ABOUT US RESPONSIVE
+============================== */
+
+@media (max-width: 991px) {
+
+    .about-hero {
+        padding: 60px 0;
+    }
+
+    .about-intro-section {
+        padding: 55px 0;
+    }
+
+    .about-image img {
+        height: 310px;
+    }
+
+    .about-content h2,
+    .about-section-heading h2 {
+        font-size: 28px;
+    }
+
+    .about-purpose-section,
+    .about-offer-section {
+        padding: 60px 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .about-hero {
+        padding: 45px 15px;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-hero p {
+        font-size: 14px;
+    }
+
+    .about-intro-section {
+        padding: 45px 0;
+    }
+
+    .about-image img {
+        height: 240px;
+    }
+
+    .about-content h2,
+    .about-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .about-purpose-section,
+    .about-offer-section {
+        padding: 45px 0;
+    }
+
+    .about-purpose-card,
+    .about-offer-card {
+        padding: 25px 20px;
+    }
+
+    .about-message-section {
+        padding-bottom: 45px;
+    }
+
+    .about-message {
+        padding: 35px 18px;
+    }
+
+    .about-message h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+
+/* ==============================
+   PHASE 8 - QUERIES RESPONSIVE
+============================== */
+
+@media (max-width: 991px) {
+
+    .queries-hero {
+        padding: 60px 0;
+    }
+
+    .queries-intro-section {
+        padding: 55px 0;
+    }
+
+    .queries-intro-image img {
+        height: 300px;
+    }
+
+    .queries-intro-content h2,
+    .queries-section-heading h2 {
+        font-size: 28px;
+    }
+
+    .queries-faq-section,
+    .queries-form-section {
+        padding: 60px 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .queries-hero {
+        padding: 45px 15px;
+    }
+
+    .queries-hero h1 {
+        font-size: 32px;
+    }
+
+    .queries-hero p {
+        font-size: 14px;
+    }
+
+    .queries-intro-section {
+        padding: 45px 0;
+    }
+
+    .queries-intro-image img {
+        height: 240px;
+    }
+
+    .queries-intro-content h2,
+    .queries-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .queries-faq-section,
+    .queries-form-section {
+        padding: 45px 0;
+    }
+
+    .queries-faq-section .accordion-button {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .queries-form-box {
+        padding: 22px 18px;
+    }
+
+    .queries-notice-section {
+        padding-bottom: 45px;
+    }
+
+    .queries-notice {
+        padding: 30px 18px;
+    }
+
+    .queries-notice h3 {
+        font-size: 23px;
+    }
+
+}
+
+
+
+/* ==============================
+   PHASE 9 - CONTACT RESPONSIVE
+============================== */
+
+@media (max-width: 991px) {
+
+    .contact-hero {
+        padding: 60px 0;
+    }
+
+    .contact-intro-section {
+        padding: 55px 0;
+    }
+
+    .contact-intro-image img {
+        height: 300px;
+    }
+
+    .contact-intro-content h2,
+    .contact-section-heading h2,
+    .contact-location-box h2 {
+        font-size: 28px;
+    }
+
+    .contact-info-section,
+    .contact-form-section {
+        padding: 60px 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .contact-hero {
+        padding: 45px 15px;
+    }
+
+    .contact-hero h1 {
+        font-size: 32px;
+    }
+
+    .contact-hero p {
+        font-size: 14px;
+    }
+
+    .contact-intro-section {
+        padding: 45px 0;
+    }
+
+    .contact-intro-image img {
+        height: 240px;
+    }
+
+    .contact-intro-content h2,
+    .contact-section-heading h2,
+    .contact-location-box h2 {
+        font-size: 25px;
+    }
+
+    .contact-info-section,
+    .contact-form-section {
+        padding: 45px 0;
+    }
+
+    .contact-info-card {
+        padding: 25px 20px;
+    }
+
+    .contact-form-box {
+        padding: 22px 18px;
+    }
+
+    .contact-location-section,
+    .contact-notice-section {
+        padding: 45px 0;
+    }
+
+    .contact-map-placeholder {
+        min-height: 180px;
+    }
+
+    .contact-notice {
+        padding: 30px 18px;
+    }
+
+    .contact-notice h3 {
+        font-size: 23px;
+    }
+
+}
+
+
+
+/* =====================================
+   PHASE 10 - SITE MAP RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+
+    .sitemap-hero {
+        padding: 55px 20px;
+    }
+
+    .sitemap-section {
+        padding: 55px 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .sitemap-hero {
+        padding: 45px 15px;
+    }
+
+    .sitemap-hero h1 {
+        font-size: 32px;
+    }
+
+    .sitemap-hero p {
+        font-size: 14px;
+    }
+
+    .sitemap-heading h2 {
+        font-size: 27px;
+    }
+
+    .sitemap-card {
+        padding: 25px 20px;
+    }
+
+    .sitemap-card h3 {
+        font-size: 20px;
+    }
+
+    .sitemap-note {
+        padding: 28px 15px;
+        margin-top: 35px;
+    }
+
+    .sitemap-note h3 {
+        font-size: 22px;
+    }
+
+}
+
+
+/* =====================================
+   PHASE 11 - THEME RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+
+    .theme-toggle-btn {
+        margin-top: 12px;
+        margin-bottom: 10px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .theme-toggle-btn {
+        width: 100%;
+        padding: 10px;
+    }
+
+}

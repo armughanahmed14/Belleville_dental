@@ -1,0 +1,3071 @@
+
+/* =====================================
+   BELLEVILLE DENTAL - MAIN STYLESHEET
+===================================== */
+
+/* General Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #444444;
+    background-color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+}
+
+:root {
+    --primary-color: #087e83;
+    --secondary-color: #e8f5f4;
+    --dark-color: #173c40;
+    --text-color: #555555;
+}
+
+/* Top Header */
+
+.top-header {
+    background-color: var(--dark-color);
+    color: white;
+    padding: 10px 0;
+    font-size: 13px;
+}
+
+.visitor-box {
+    font-weight: 600;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    padding: 15px 0;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    background-color: var(--primary-color);
+    color: white;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.logo-name {
+    color: var(--dark-color);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.logo-name span {
+    color: var(--primary-color);
+}
+
+.navbar-nav .nav-link {
+    color: var(--dark-color);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 9px !important;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--primary-color);
+}
+
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+
+.hero-section {
+    background: linear-gradient(120deg, #e8f5f4, #ffffff);
+    padding: 75px 0;
+    overflow: hidden;
+}
+
+.hero-label,
+.section-label {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    color: var(--dark-color);
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.hero-content h1 span,
+.section-heading span {
+    color: var(--primary-color);
+}
+
+.hero-content p {
+    color: var(--text-color);
+    line-height: 1.9;
+    font-size: 15px;
+    max-width: 500px;
+}
+
+.hero-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--dark-color);
+    color: white;
+}
+
+.btn-outline-custom {
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 13px 22px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-outline-custom:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.hero-features {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.hero-features div {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-features strong {
+    color: var(--dark-color);
+    font-size: 17px;
+}
+
+.hero-features small {
+    color: #777777;
+    font-size: 12px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Common Section Styling */
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--dark-color);
+    margin-top: 15px;
+}
+
+.section-description {
+    max-width: 750px;
+    margin: 20px auto 0;
+    color: var(--text-color);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* Category Cards */
+
+.categories-section {
+    background-color: #f8fbfb;
+}
+
+.category-card {
+    background-color: white;
+    padding: 30px 22px;
+    height: 100%;
+    border-radius: 10px;
+    border: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    border-color: var(--primary-color);
+}
+
+.category-icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.category-card h4 {
+    font-size: 17px;
+    color: var(--dark-color);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+.category-card a {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 13px;
+}
+
+/* Care Banner */
+
+.care-banner {
+    background: linear-gradient(120deg, #087e83, #173c40);
+    padding: 65px 15px;
+    color: white;
+}
+
+.care-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.care-banner p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Footer */
+
+.main-footer {
+    background-color: #142f33;
+    color: #dce6e6;
+    padding: 60px 0 20px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.main-footer h5 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.main-footer p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #dce6e6;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #56d0ca;
+    padding-left: 5px;
+}
+
+.main-footer hr {
+    border-color: #496064;
+    margin-top: 35px;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Bottom Ticker */
+
+.ticker-bar {
+    background-color: #087e83;
+    color: white;
+    padding: 10px 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.ticker-content {
+    display: inline-block;
+    padding-left: 100%;
+    animation: tickerMove 25s linear infinite;
+    font-size: 12px;
+}
+
+@keyframes tickerMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* Simple Fade Animation */
+
+.hero-content,
+.category-card {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   PROFESSIONAL EDUCATION PAGE
+===================================== */
+
+/* Inner Page Banner */
+
+.inner-page-banner {
+    background: linear-gradient(120deg, #e8f5f4, #d4ecea);
+    padding: 75px 0;
+    text-align: center;
+}
+
+.inner-page-banner span {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.inner-page-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    color: var(--dark-color);
+    margin: 15px 0;
+}
+
+.inner-page-banner p {
+    color: var(--text-color);
+    font-size: 14px;
+}
+
+.breadcrumb-text {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.breadcrumb-text a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Professional Introduction */
+
+.professional-intro {
+    background-color: white;
+}
+
+.professional-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Education Cards */
+
+.education-resources {
+    background-color: #f8fbfb;
+}
+
+.education-card {
+    background-color: white;
+    padding: 30px;
+    height: 100%;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.education-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.education-card h4 {
+    color: var(--dark-color);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.education-card p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.education-card ul {
+    padding-left: 18px;
+    margin: 15px 0;
+}
+
+.education-card ul li {
+    color: #666666;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.education-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Course Boxes */
+
+.course-section {
+    background-color: white;
+}
+
+.course-box {
+    background-color: #f8fbfb;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+    height: 100%;
+}
+
+.course-box h5 {
+    color: var(--dark-color);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.course-box p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.course-box span {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Documents */
+
+.documents-section {
+    background-color: #f8fbfb;
+}
+
+.document-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    height: 100%;
+    border: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+.document-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.document-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.document-card h5 {
+    color: var(--dark-color);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.document-card p {
+    font-size: 13px;
+    color: var(--text-color);
+}
+
+.document-card a {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =====================================
+   PATIENT EDUCATION PAGE
+===================================== */
+
+/* Patient Introduction */
+
+.patient-intro {
+    background-color: white;
+}
+
+.patient-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Dental Problems Section */
+
+.dental-problems {
+    background-color: #f8fbfb;
+}
+
+.patient-card {
+    background-color: white;
+    padding: 28px;
+    height: 100%;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.patient-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.patient-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.patient-card h4 {
+    color: var(--dark-color);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.patient-card p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.patient-card h6 {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.patient-card ul {
+    padding-left: 18px;
+}
+
+.patient-card ul li {
+    color: #666666;
+    font-size: 12px;
+    margin-bottom: 9px;
+}
+
+/* Oral Hygiene Section */
+
+.oral-hygiene {
+    background-color: white;
+}
+
+.hygiene-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px;
+    background-color: #f8fbfb;
+    border-radius: 10px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.hygiene-box:hover {
+    background-color: var(--secondary-color);
+}
+
+.hygiene-number {
+    color: var(--primary-color);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.hygiene-box h5 {
+    color: var(--dark-color);
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.hygiene-box p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Dental Notice */
+
+.dental-notice {
+    background: linear-gradient(120deg, #087e83, #173c40);
+    color: white;
+    padding: 65px 15px;
+}
+
+.dental-notice h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.dental-notice p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   RESEARCH PAGE STYLING
+===================================== */
+
+/* Research Introduction */
+
+.research-intro {
+    background-color: white;
+}
+
+.research-main-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Research Topics */
+
+.research-topics {
+    background-color: #f8fbfb;
+}
+
+.research-topic-card {
+    background-color: white;
+    padding: 28px 20px;
+    text-align: center;
+    height: 100%;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.research-topic-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.research-icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.research-topic-card h5 {
+    color: var(--dark-color);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.research-topic-card p {
+    color: var(--text-color);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* Latest Research Cards */
+
+.latest-research {
+    background-color: white;
+}
+
+.research-card {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.research-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.research-card-icon {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-size: 55px;
+    text-align: center;
+    padding: 25px;
+}
+
+.research-card-body {
+    padding: 25px;
+}
+
+.research-tag {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.research-card-body h4 {
+    color: var(--dark-color);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.research-card-body p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.research-card-body small {
+    display: block;
+    color: #888888;
+    font-size: 11px;
+    margin-bottom: 18px;
+}
+
+.research-card-body a {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* Research Documents */
+
+.research-documents {
+    background-color: #f8fbfb;
+}
+
+.media-document-card {
+    background-color: white;
+    padding: 30px 22px;
+    border-radius: 10px;
+    border: 1px solid #eeeeee;
+    text-align: center;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.media-document-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.media-document-card h5 {
+    color: var(--dark-color);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.media-document-card p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.media-document-card a {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* Video Library */
+
+.video-library {
+    background-color: white;
+}
+
+.video-card {
+    background-color: #f8fbfb;
+    padding: 30px 22px;
+    text-align: center;
+    border-radius: 10px;
+    height: 100%;
+    border: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+.video-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary-color);
+}
+
+.video-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    font-size: 22px;
+    margin: 0 auto 20px;
+}
+
+.video-card h5 {
+    color: var(--dark-color);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.video-card p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.video-card a {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* Research Banner */
+
+.research-banner {
+    background: linear-gradient(120deg, #087e83, #173c40);
+    color: white;
+    padding: 65px 15px;
+}
+
+.research-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.research-banner p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   PHASE 5 - PRODUCTS PAGE  
+===================================== */
+
+/* Products Hero */
+.products-hero {
+    background: linear-gradient(120deg, #087e83, #173c40);
+    color: white;
+    padding: 85px 20px;
+}
+
+.products-small-heading {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: #cce9e6;
+}
+
+.products-hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.products-hero p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    color: #f1f1f1;
+}
+
+/* Products Introduction */
+.products-intro {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.products-intro h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--dark-color);
+    margin-bottom: 20px;
+}
+
+.products-intro p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.products-intro-box {
+    background: #eef7f6;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #dcebea;
+}
+
+.intro-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.products-intro-box h4 {
+    color: var(--dark-color);
+    font-weight: 600;
+}
+
+.products-intro-box p {
+    margin-bottom: 0;
+}
+
+/* Section Heading */
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--dark-color);
+    font-size: 32px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--text-color);
+}
+
+/* Product Cards Section */
+.product-categories {
+    background: #f7fafa;
+    padding: 75px 0;
+}
+
+.product-card {
+    background: white;
+    height: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e5eeee;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.10);
+}
+
+.product-image {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image span {
+    font-size: 75px;
+}
+
+.product-image-one {
+    background: #e5f4f2;
+}
+
+.product-image-two {
+    background: #f4eeee;
+}
+
+.product-image-three {
+    background: #eaf1fa;
+}
+
+.product-image-four {
+    background: #f5f0e6;
+}
+
+.product-image-five {
+    background: #eeeafa;
+}
+
+.product-image-six {
+    background: #eaf2e9;
+}
+
+.product-card-content {
+    padding: 25px;
+}
+
+.product-category-label {
+    display: inline-block;
+    color: var(--primary-color);
+    background: #eaf5f3;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 13px;
+}
+
+.product-card-content h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--dark-color);
+    margin-bottom: 12px;
+}
+
+.product-card-content p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 76px;
+}
+
+.product-link {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+.product-link:hover {
+    color: var(--dark-color);
+    text-decoration: underline;
+}
+
+/* Product Tips */
+.product-tips {
+    padding: 75px 0;
+}
+
+.product-tip-card {
+    height: 100%;
+    background: white;
+    border: 1px solid #e4eeee;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.tip-number {
+    color: var(--primary-color);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.product-tip-card h4 {
+    color: var(--dark-color);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.product-tip-card p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Product Notice */
+.product-notice {
+    background: #eef7f6;
+    border-left: 5px solid var(--primary-color);
+    padding: 28px;
+    border-radius: 8px;
+    margin-top: 25px;
+    margin-bottom: 65px;
+}
+
+.product-notice h3 {
+    color: var(--dark-color);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.product-notice p {
+    color: var(--text-color);
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Products Contact Banner */
+.products-contact {
+    background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+    color: white;
+    padding: 65px 20px;
+}
+
+.products-contact h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.products-contact p {
+    margin-bottom: 25px;
+}
+
+.products-contact .btn {
+    color: var(--dark-color);
+    font-weight: 600;
+    padding: 11px 28px;
+    border-radius: 25px;
+}
+
+/* Footer Links */
+.footer-links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 10px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #b9e3df;
+}
+
+
+/* =========================================
+   PHASE 5 - PRODUCTS PAGE ONLY
+   Shared website design remains unchanged
+========================================= */
+
+/* Products Hero */
+.products-hero {
+    background: linear-gradient(120deg, #eaf5f3, #c3dbdb);
+    padding: 52px 20px;
+    border-bottom: 1px solid #e1eeec;
+}
+
+.products-label {
+    display: inline-block;
+    color: #25877e;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.products-hero h1 {
+    color: #173f3c;
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.products-hero p {
+    color: #5b6b69;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Products Introduction */
+.products-intro {
+    padding: 70px 0;
+}
+
+.products-section-label {
+    color: #25877e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.products-intro h2 {
+    color: #173f3c;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 12px 0 18px;
+}
+
+.products-intro p {
+    color: #687775;
+    line-height: 1.8;
+}
+
+.products-intro-box {
+    background: #eef7f6;
+    border: 1px solid #dcebe8;
+    border-radius: 12px;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.products-intro-icon {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.products-intro-box h3 {
+    color: #173f3c;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.products-intro-box p {
+    margin: 10px 0 0;
+}
+
+/* Products Heading */
+.products-heading {
+    margin-bottom: 38px;
+}
+
+.products-heading h2 {
+    color: #173f3c;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.products-heading p {
+    color: #687775;
+}
+
+/* Products Cards */
+.products-list-section {
+    background: #f7fafa;
+    padding: 70px 0;
+}
+
+.dental-product-card {
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid #e3edeb;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(23, 63, 60, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dental-product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(23, 63, 60, 0.12);
+}
+
+.dental-product-image {
+    height: 185px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dental-product-image span {
+    font-size: 72px;
+}
+
+.product-bg-one {
+    background: #e7f3f1;
+}
+
+.product-bg-two {
+    background: #f5eeee;
+}
+
+.product-bg-three {
+    background: #eaf1f8;
+}
+
+.product-bg-four {
+    background: #f5f0e6;
+}
+
+.product-bg-five {
+    background: #efebf7;
+}
+
+.product-bg-six {
+    background: #edf3e9;
+}
+
+.dental-product-content {
+    padding: 24px;
+}
+
+.dental-product-type {
+    display: inline-block;
+    background: #eaf5f3;
+    color: #25877e;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 13px;
+}
+
+.dental-product-content h3 {
+    color: #173f3c;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.dental-product-content p {
+    color: #687775;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 76px;
+}
+
+.dental-product-content a {
+    color: #25877e;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.dental-product-content a:hover {
+    color: #173f3c;
+    text-decoration: underline;
+}
+
+/* Dental Care Tips */
+.products-tips-section {
+    padding: 70px 0;
+}
+
+.dental-tip-card {
+    height: 100%;
+    padding: 25px;
+    border: 1px solid #e3edeb;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(23, 63, 60, 0.05);
+}
+
+.dental-tip-card span {
+    display: block;
+    color: #25877e;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+.dental-tip-card h3 {
+    color: #173f3c;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.dental-tip-card p {
+    color: #687775;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Product Notice */
+.products-notice-section {
+    padding: 0 0 65px;
+}
+
+.products-notice {
+    background: #eef7f6;
+    border-left: 5px solid #25877e;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.products-notice h3 {
+    color: #173f3c;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.products-notice p {
+    color: #687775;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Products Contact Banner */
+.products-contact-banner {
+    background: linear-gradient(120deg, #087e83, #173c40);
+    color: white;
+    padding: 60px 20px;
+}
+
+.products-contact-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.products-contact-banner p {
+    margin-bottom: 22px;
+}
+
+.products-contact-banner .btn {
+    color: #1e625c;
+    font-weight: 600;
+    padding: 10px 27px;
+    border-radius: 25px;
+}
+    
+
+/* ==============================
+   PHASE 6 - GALLERY PAGE
+============================== */
+
+.gallery-hero {
+    background-color: #f1f8f7;
+    padding: 55px 0;
+}
+
+.gallery-label {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.gallery-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 15px 0;
+    color: var(--dark-color);
+}
+
+.gallery-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.gallery-intro {
+    padding: 75px 0;
+}
+
+.gallery-intro-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.gallery-small-heading {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.gallery-intro-content h2,
+.gallery-section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.gallery-intro-content p,
+.gallery-section-heading p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.gallery-main-section {
+    background-color: #f8fbfa;
+    padding: 75px 0;
+}
+
+.gallery-section-heading {
+    margin-bottom: 40px;
+}
+
+.gallery-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-6px);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card-caption {
+    padding: 20px;
+}
+
+.gallery-card-caption h5 {
+    color: var(--dark-color);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.gallery-card-caption p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.gallery-message-section {
+    padding: 70px 0;
+}
+
+.gallery-message {
+    background-color: #edf6f4;
+    padding: 45px 25px;
+    border-radius: 12px;
+}
+
+.gallery-message h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.gallery-message p {
+    color: var(--text-color);
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.gallery-message-btn {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 25px;
+    border-radius: 5px;
+}
+
+.gallery-message-btn:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+
+/* ==============================
+   PHASE 7 - ABOUT US PAGE
+============================== */
+
+.about-hero {
+    background-color: #f1f8f7;
+    padding: 55px 0;
+}
+
+.about-label {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.about-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 15px 0;
+    color: var(--dark-color);
+}
+
+.about-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.about-intro-section {
+    padding: 75px 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-small-heading {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.about-content h2,
+.about-section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.about-content p,
+.about-section-heading p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.about-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 22px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.about-button:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+.about-purpose-section {
+    background-color: #f8fbfa;
+    padding: 75px 0;
+}
+
+.about-section-heading {
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.about-purpose-card {
+    background-color: #ffffff;
+    padding: 30px 25px;
+    height: 100%;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.about-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background-color: #e8f3f1;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.about-purpose-card h4 {
+    color: var(--dark-color);
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.about-purpose-card p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.about-offer-section {
+    padding: 75px 0;
+}
+
+.about-offer-card {
+    background-color: #ffffff;
+    border: 1px solid #e8eeee;
+    padding: 28px 25px;
+    height: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-offer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.about-offer-card h4 {
+    color: var(--dark-color);
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.about-offer-card p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.about-offer-card a {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.about-offer-card a:hover {
+    text-decoration: underline;
+}
+
+.about-message-section {
+    padding: 0 0 75px;
+}
+
+.about-message {
+    background-color: #edf6f4;
+    padding: 45px 25px;
+    border-radius: 12px;
+}
+
+.about-message h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-message p {
+    color: var(--text-color);
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.about-message-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 25px;
+    border-radius: 5px;
+}
+
+.about-message-button:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+
+
+/* ==============================
+   PHASE 8 - QUERIES PAGE
+============================== */
+
+.queries-hero {
+    background-color: #f1f8f7;
+    padding: 55px 0;
+}
+
+.queries-label {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.queries-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 15px 0;
+    color: var(--dark-color);
+}
+
+.queries-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.queries-intro-section {
+    padding: 75px 0;
+}
+
+.queries-intro-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.queries-small-heading {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.queries-intro-content h2,
+.queries-section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.queries-intro-content p,
+.queries-section-heading p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.queries-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 22px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.queries-button:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+.queries-faq-section {
+    background-color: #f8fbfa;
+    padding: 75px 0;
+}
+
+.queries-section-heading {
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.queries-faq-section .accordion {
+    max-width: 900px;
+    margin: auto;
+}
+
+.queries-faq-section .accordion-item {
+    border: 1px solid #e5eeee;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.queries-faq-section .accordion-button {
+    color: var(--dark-color);
+    font-weight: 600;
+    padding: 18px 20px;
+}
+
+.queries-faq-section .accordion-button:not(.collapsed) {
+    background-color: #eaf4f2;
+    color: var(--dark-color);
+    box-shadow: none;
+}
+
+.queries-faq-section .accordion-button:focus {
+    box-shadow: none;
+    border-color: #e5eeee;
+}
+
+.queries-faq-section .accordion-body {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.queries-form-section {
+    padding: 75px 0;
+}
+
+.queries-form-box {
+    max-width: 850px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.queries-form-box .form-label {
+    color: var(--dark-color);
+    font-weight: 500;
+}
+
+.queries-form-box .form-control {
+    padding: 12px;
+    border: 1px solid #dce5e3;
+    border-radius: 6px;
+}
+
+.queries-form-box .form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.15rem rgba(0, 128, 128, 0.12);
+}
+
+.queries-submit-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 30px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.queries-submit-button:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+.queries-form-note {
+    color: #777777;
+    font-size: 12px;
+    text-align: center;
+    margin: 20px 0 0;
+}
+
+.queries-notice-section {
+    padding: 0 0 75px;
+}
+
+.queries-notice {
+    background-color: #edf6f4;
+    padding: 40px 25px;
+    border-radius: 12px;
+}
+
+.queries-notice h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.queries-notice p {
+    color: var(--text-color);
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+.queries-contact-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 25px;
+    border-radius: 5px;
+}
+
+.queries-contact-button:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+
+
+/* ==============================
+   PHASE 9 - CONTACT PAGE
+============================== */
+
+.contact-hero {
+    background-color: #f1f8f7;
+    padding: 55px 0;
+}
+
+.contact-label {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.contact-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 15px 0;
+    color: var(--dark-color);
+}
+
+.contact-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.contact-intro-section {
+    padding: 75px 0;
+}
+
+.contact-intro-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.contact-small-heading {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.contact-intro-content h2,
+.contact-section-heading h2,
+.contact-location-box h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.contact-intro-content p,
+.contact-section-heading p,
+.contact-location-box > p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.contact-main-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 22px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.contact-main-button:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+.contact-info-section {
+    background-color: #f8fbfa;
+    padding: 75px 0;
+}
+
+.contact-section-heading {
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.contact-info-card {
+    background-color: #ffffff;
+    padding: 30px 22px;
+    text-align: center;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.contact-info-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: #e8f3f1;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.contact-info-card h4 {
+    color: var(--dark-color);
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.contact-info-card p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-form-section {
+    padding: 75px 0;
+}
+
+.contact-form-box {
+    max-width: 850px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.contact-form-box .form-label {
+    color: var(--dark-color);
+    font-weight: 500;
+}
+
+.contact-form-box .form-control {
+    padding: 12px;
+    border: 1px solid #dce5e3;
+    border-radius: 6px;
+}
+
+.contact-form-box .form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.15rem rgba(0, 128, 128, 0.12);
+}
+
+.contact-submit-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 30px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.contact-submit-button:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+.contact-form-note {
+    color: #777777;
+    font-size: 12px;
+    text-align: center;
+    margin: 20px 0 0;
+}
+
+.contact-location-section {
+    background-color: #f8fbfa;
+    padding: 65px 0;
+}
+
+.contact-location-box {
+    max-width: 900px;
+    margin: auto;
+}
+
+.contact-map-placeholder {
+    min-height: 220px;
+    background-color: #e8f1ef;
+    border: 1px dashed #9dbbb5;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.contact-map-placeholder p {
+    color: var(--dark-color);
+    font-weight: 500;
+    margin: 0;
+}
+
+.contact-notice-section {
+    padding: 65px 0;
+}
+
+.contact-notice {
+    background-color: #edf6f4;
+    padding: 40px 25px;
+    border-radius: 12px;
+}
+
+.contact-notice h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.contact-notice p {
+    color: var(--text-color);
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+.contact-notice-button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 11px 25px;
+    border-radius: 5px;
+}
+
+.contact-notice-button:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+
+
+/* =====================================
+   PHASE 10 - SITE MAP PAGE
+===================================== */
+
+.sitemap-hero {
+    background-color: #f1f8f7;;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.sitemap-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: rgb(29, 29, 29);
+    margin-bottom: 15px;
+}
+
+.sitemap-hero p {
+    color: rgb(45, 44, 44);
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.sitemap-section {
+    padding: 70px 0;
+    background-color: #ffffff;
+}
+
+.sitemap-heading {
+    margin-bottom: 40px;
+}
+
+.sitemap-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.sitemap-heading p {
+    color: var(--text-color);
+}
+
+.sitemap-card {
+    background-color: #f8fbfa;
+    border: 1px solid #e3eeee;
+    border-radius: 10px;
+    padding: 30px 25px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.sitemap-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.sitemap-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.sitemap-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.sitemap-card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.sitemap-card ul li {
+    margin-bottom: 12px;
+    color: var(--primary-color);
+}
+
+.sitemap-card ul li:last-child {
+    margin-bottom: 0;
+}
+
+.sitemap-card ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sitemap-card ul li a:hover {
+    color: var(--primary-color);
+    padding-left: 5px;
+}
+
+.sitemap-note {
+    background-color: #f3f8f7;
+    border-radius: 10px;
+    padding: 35px 20px;
+    margin-top: 50px;
+}
+
+.sitemap-note h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-color);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.sitemap-note p {
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.sitemap-btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 11px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.sitemap-btn:hover {
+    background-color: var(--dark-color);
+    color: white;
+}
+
+
+
+
+/* =====================================
+   PHASE 11 - FINAL DARK MODE THEME
+   BELLEVILLE DENTAL
+===================================== */
+
+/* Theme Button */
+
+.theme-toggle-btn {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-toggle-btn:hover {
+    background-color: var(--dark-color);
+    color: #ffffff;
+}
+
+/* Dark Mode Color Variables */
+
+body.dark-theme {
+    --primary-color: #55b9ae;
+    --secondary-color: #263a40;
+    --dark-color: #f1f5f4;
+    --text-color: #c2d0ce;
+
+    background-color: #101c20;
+    color: #c2d0ce;
+}
+
+/* Main Background */
+
+body.dark-theme,
+body.dark-theme main {
+    background-color: #101c20;
+    color: #c2d0ce;
+}
+
+/* Headings */
+
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h4,
+body.dark-theme h5,
+body.dark-theme h6 {
+    color: #f1f5f4;
+}
+
+/* Paragraphs and Text */
+
+body.dark-theme p,
+body.dark-theme li {
+    color: #c2d0ce;
+}
+
+body.dark-theme small {
+    color: #aabbb8;
+}
+
+/* Navbar */
+
+body.dark-theme .navbar {
+    background-color: #17272c !important;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.25);
+}
+
+body.dark-theme .logo-name {
+    color: #f1f5f4;
+}
+
+body.dark-theme .navbar-nav .nav-link {
+    color: #e5eeee !important;
+}
+
+body.dark-theme .navbar-nav .nav-link:hover,
+body.dark-theme .navbar-nav .nav-link.active {
+    color: #55b9ae !important;
+}
+
+body.dark-theme .navbar-toggler {
+    border-color: #52666a;
+}
+
+body.dark-theme .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Dropdown */
+
+body.dark-theme .dropdown-menu {
+    background-color: #203238;
+    border: 1px solid #34494e;
+}
+
+body.dark-theme .dropdown-item {
+    color: #e5eeee;
+}
+
+body.dark-theme .dropdown-item:hover,
+body.dark-theme .dropdown-item:focus {
+    background-color: #30474c;
+    color: #55b9ae;
+}
+
+/* Top Header */
+
+body.dark-theme .top-header {
+    background-color: #0b1519;
+    color: #ffffff;
+}
+
+/* Hero Sections */
+
+body.dark-theme .hero-section,
+body.dark-theme .inner-page-banner,
+body.dark-theme .gallery-hero,
+body.dark-theme .about-hero,
+body.dark-theme .queries-hero,
+body.dark-theme .contact-hero {
+    background: linear-gradient(120deg, #172d31, #101c20);
+}
+
+body.dark-theme .hero-content h1,
+body.dark-theme .inner-page-banner h1,
+body.dark-theme .gallery-hero h1,
+body.dark-theme .about-hero h1,
+body.dark-theme .queries-hero h1,
+body.dark-theme .contact-hero h1 {
+    color: #f1f5f4;
+}
+
+body.dark-theme .hero-content p,
+body.dark-theme .inner-page-banner p,
+body.dark-theme .gallery-hero p,
+body.dark-theme .about-hero p,
+body.dark-theme .queries-hero p,
+body.dark-theme .contact-hero p {
+    color: #c2d0ce;
+}
+
+/* Products Hero */
+
+body.dark-theme .products-hero {
+    background: linear-gradient(120deg, #172d31, #101c20);
+    border-bottom-color: #34494e;
+}
+
+body.dark-theme .products-hero h1,
+body.dark-theme .products-intro h2,
+body.dark-theme .products-intro-box h3,
+body.dark-theme .products-heading h2 {
+    color: #f1f5f4;
+}
+
+body.dark-theme .products-hero p,
+body.dark-theme .products-intro p,
+body.dark-theme .products-heading p {
+    color: #c2d0ce;
+}
+
+body.dark-theme .products-label,
+body.dark-theme .products-section-label {
+    color: #55b9ae;
+}
+
+/* Normal Content Sections */
+
+body.dark-theme .professional-intro,
+body.dark-theme .course-section,
+body.dark-theme .patient-intro,
+body.dark-theme .oral-hygiene,
+body.dark-theme .research-intro,
+body.dark-theme .latest-research,
+body.dark-theme .video-library,
+body.dark-theme .products-intro,
+body.dark-theme .product-tips,
+body.dark-theme .products-tips-section,
+body.dark-theme .gallery-intro,
+body.dark-theme .gallery-message-section,
+body.dark-theme .about-intro-section,
+body.dark-theme .about-offer-section,
+body.dark-theme .about-message-section,
+body.dark-theme .queries-intro-section,
+body.dark-theme .queries-form-section,
+body.dark-theme .queries-notice-section,
+body.dark-theme .contact-intro-section,
+body.dark-theme .contact-form-section,
+body.dark-theme .contact-notice-section,
+body.dark-theme .sitemap-section {
+    background-color: #101c20;
+}
+
+/* Light Background Sections */
+
+body.dark-theme .categories-section,
+body.dark-theme .education-resources,
+body.dark-theme .documents-section,
+body.dark-theme .dental-problems,
+body.dark-theme .research-topics,
+body.dark-theme .research-documents,
+body.dark-theme .product-categories,
+body.dark-theme .products-list-section,
+body.dark-theme .gallery-main-section,
+body.dark-theme .about-purpose-section,
+body.dark-theme .queries-faq-section,
+body.dark-theme .contact-info-section,
+body.dark-theme .contact-location-section {
+    background-color: #15262b;
+}
+
+/* Cards */
+
+body.dark-theme .category-card,
+body.dark-theme .education-card,
+body.dark-theme .document-card,
+body.dark-theme .patient-card,
+body.dark-theme .research-topic-card,
+body.dark-theme .research-card,
+body.dark-theme .media-document-card,
+body.dark-theme .video-card,
+body.dark-theme .product-card,
+body.dark-theme .product-tip-card,
+body.dark-theme .dental-product-card,
+body.dark-theme .dental-tip-card,
+body.dark-theme .gallery-card,
+body.dark-theme .about-purpose-card,
+body.dark-theme .about-offer-card,
+body.dark-theme .contact-info-card,
+body.dark-theme .sitemap-card {
+    background-color: #1b2b30;
+    border-color: #34494e;
+    color: #c2d0ce;
+}
+
+/* Card Headings */
+
+body.dark-theme .category-card h4,
+body.dark-theme .education-card h4,
+body.dark-theme .document-card h5,
+body.dark-theme .patient-card h4,
+body.dark-theme .research-topic-card h5,
+body.dark-theme .research-card-body h4,
+body.dark-theme .media-document-card h5,
+body.dark-theme .video-card h5,
+body.dark-theme .product-card-content h3,
+body.dark-theme .product-tip-card h4,
+body.dark-theme .dental-product-content h3,
+body.dark-theme .dental-tip-card h3,
+body.dark-theme .gallery-card-caption h5,
+body.dark-theme .about-purpose-card h4,
+body.dark-theme .about-offer-card h4,
+body.dark-theme .contact-info-card h4,
+body.dark-theme .sitemap-card h3 {
+    color: #f1f5f4;
+}
+
+/* Card Paragraphs */
+
+body.dark-theme .category-card p,
+body.dark-theme .education-card p,
+body.dark-theme .education-card ul li,
+body.dark-theme .document-card p,
+body.dark-theme .patient-card p,
+body.dark-theme .patient-card ul li,
+body.dark-theme .research-topic-card p,
+body.dark-theme .research-card-body p,
+body.dark-theme .research-card-body small,
+body.dark-theme .media-document-card p,
+body.dark-theme .video-card p,
+body.dark-theme .product-card-content p,
+body.dark-theme .product-tip-card p,
+body.dark-theme .dental-product-content p,
+body.dark-theme .dental-tip-card p,
+body.dark-theme .gallery-card-caption p,
+body.dark-theme .about-purpose-card p,
+body.dark-theme .about-offer-card p,
+body.dark-theme .contact-info-card p,
+body.dark-theme .sitemap-card ul li a {
+    color: #c2d0ce;
+}
+
+/* Smaller Information Boxes */
+
+body.dark-theme .course-box,
+body.dark-theme .hygiene-box,
+body.dark-theme .products-intro-box,
+body.dark-theme .sitemap-card,
+body.dark-theme .sitemap-note {
+    background-color: #203238;
+    border-color: #34494e;
+}
+
+body.dark-theme .course-box h5,
+body.dark-theme .hygiene-box h5,
+body.dark-theme .sitemap-note h3 {
+    color: #f1f5f4;
+}
+
+body.dark-theme .course-box p,
+body.dark-theme .hygiene-box p,
+body.dark-theme .sitemap-note p {
+    color: #c2d0ce;
+}
+
+/* Product Image Backgrounds */
+
+body.dark-theme .product-image-one,
+body.dark-theme .product-bg-one {
+    background-color: #25423f;
+}
+
+body.dark-theme .product-image-two,
+body.dark-theme .product-bg-two {
+    background-color: #3b3032;
+}
+
+body.dark-theme .product-image-three,
+body.dark-theme .product-bg-three {
+    background-color: #29394b;
+}
+
+body.dark-theme .product-image-four,
+body.dark-theme .product-bg-four {
+    background-color: #403a2c;
+}
+
+body.dark-theme .product-image-five,
+body.dark-theme .product-bg-five {
+    background-color: #373047;
+}
+
+body.dark-theme .product-image-six,
+body.dark-theme .product-bg-six {
+    background-color: #2e4030;
+}
+
+/* Product Labels */
+
+body.dark-theme .product-category-label,
+body.dark-theme .dental-product-type,
+body.dark-theme .research-tag {
+    background-color: #29413f;
+    color: #70d0c5;
+}
+
+/* Notice and Message Boxes */
+
+body.dark-theme .product-notice,
+body.dark-theme .products-notice,
+body.dark-theme .gallery-message,
+body.dark-theme .about-message,
+body.dark-theme .queries-notice,
+body.dark-theme .contact-notice {
+    background-color: #203238;
+    border-color: #55b9ae;
+}
+
+body.dark-theme .product-notice h3,
+body.dark-theme .products-notice h3,
+body.dark-theme .gallery-message h2,
+body.dark-theme .about-message h2,
+body.dark-theme .queries-notice h3,
+body.dark-theme .contact-notice h3 {
+    color: #f1f5f4;
+}
+
+body.dark-theme .product-notice p,
+body.dark-theme .products-notice p,
+body.dark-theme .gallery-message p,
+body.dark-theme .about-message p,
+body.dark-theme .queries-notice p,
+body.dark-theme .contact-notice p {
+    color: #c2d0ce;
+}
+
+/* Icon Backgrounds */
+
+body.dark-theme .about-icon,
+body.dark-theme .contact-info-icon {
+    background-color: #29413f;
+    color: #70d0c5;
+}
+
+/* Links */
+
+body.dark-theme .category-card a,
+body.dark-theme .education-card a,
+body.dark-theme .document-card a,
+body.dark-theme .research-card-body a,
+body.dark-theme .media-document-card a,
+body.dark-theme .video-card a,
+body.dark-theme .product-link,
+body.dark-theme .dental-product-content a,
+body.dark-theme .about-offer-card a,
+body.dark-theme .sitemap-card ul li a:hover {
+    color: #70d0c5;
+}
+
+body.dark-theme .breadcrumb-text a {
+    color: #70d0c5;
+}
+
+/* Buttons */
+
+body.dark-theme .btn-primary-custom,
+body.dark-theme .gallery-message-btn,
+body.dark-theme .about-button,
+body.dark-theme .queries-button,
+body.dark-theme .queries-submit-button,
+body.dark-theme .queries-contact-button,
+body.dark-theme .contact-main-button,
+body.dark-theme .contact-submit-button,
+body.dark-theme .contact-notice-button,
+body.dark-theme .sitemap-btn {
+    background-color: #087e83;
+    color: #ffffff;
+}
+
+body.dark-theme .btn-primary-custom:hover,
+body.dark-theme .gallery-message-btn:hover,
+body.dark-theme .about-button:hover,
+body.dark-theme .queries-button:hover,
+body.dark-theme .queries-submit-button:hover,
+body.dark-theme .queries-contact-button:hover,
+body.dark-theme .contact-main-button:hover,
+body.dark-theme .contact-submit-button:hover,
+body.dark-theme .contact-notice-button:hover,
+body.dark-theme .sitemap-btn:hover {
+    background-color: #55b9ae;
+    color: #101c20;
+}
+
+body.dark-theme .btn-outline-custom {
+    border-color: #55b9ae;
+    color: #70d0c5;
+}
+
+body.dark-theme .btn-outline-custom:hover {
+    background-color: #087e83;
+    color: #ffffff;
+}
+
+/* Forms */
+
+body.dark-theme .queries-form-box,
+body.dark-theme .contact-form-box {
+    background-color: #1b2b30;
+    border: 1px solid #34494e;
+}
+
+body.dark-theme .form-label {
+    color: #e5eeee;
+}
+
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select,
+body.dark-theme .form-control,
+body.dark-theme .form-select {
+    background-color: #15262b;
+    color: #f1f5f4;
+    border-color: #52666a;
+}
+
+body.dark-theme input::placeholder,
+body.dark-theme textarea::placeholder,
+body.dark-theme .form-control::placeholder {
+    color: #aabbb8;
+}
+
+body.dark-theme input:focus,
+body.dark-theme textarea:focus,
+body.dark-theme select:focus,
+body.dark-theme .form-control:focus,
+body.dark-theme .form-select:focus {
+    background-color: #203238;
+    color: #ffffff;
+    border-color: #55b9ae;
+    box-shadow: 0 0 0 0.15rem rgba(85, 185, 174, 0.15);
+}
+
+body.dark-theme option {
+    background-color: #203238;
+    color: #ffffff;
+}
+
+body.dark-theme .queries-form-note,
+body.dark-theme .contact-form-note {
+    color: #aabbb8;
+}
+
+/* FAQ Accordion */
+
+body.dark-theme .queries-faq-section .accordion-item {
+    background-color: #1b2b30;
+    border-color: #34494e;
+}
+
+body.dark-theme .queries-faq-section .accordion-button {
+    background-color: #203238;
+    color: #f1f5f4;
+}
+
+body.dark-theme .queries-faq-section .accordion-button:not(.collapsed) {
+    background-color: #29413f;
+    color: #70d0c5;
+}
+
+body.dark-theme .queries-faq-section .accordion-button::after {
+    filter: invert(1);
+}
+
+body.dark-theme .queries-faq-section .accordion-body {
+    background-color: #1b2b30;
+    color: #c2d0ce;
+}
+
+/* Contact Map */
+
+body.dark-theme .contact-map-placeholder {
+    background-color: #203238;
+    border-color: #52666a;
+}
+
+body.dark-theme .contact-map-placeholder p {
+    color: #f1f5f4;
+}
+
+/* Footer */
+
+body.dark-theme .main-footer {
+    background-color: #0b1519;
+    color: #c2d0ce;
+}
+
+body.dark-theme .main-footer h3,
+body.dark-theme .main-footer h4,
+body.dark-theme .main-footer h5,
+body.dark-theme .footer-logo {
+    color: #ffffff;
+}
+
+body.dark-theme .main-footer p,
+body.dark-theme .main-footer a {
+    color: #c2d0ce;
+}
+
+body.dark-theme .main-footer a:hover {
+    color: #70d0c5;
+}
+
+body.dark-theme .main-footer hr {
+    border-color: #34494e;
+}
+
+/* Ticker */
+
+body.dark-theme .ticker-bar {
+    background-color: #203238;
+    color: #ffffff;
+}
+
+/* Sitemap */
+
+body.dark-theme .sitemap-card ul li {
+    color: #70d0c5;
+}
+
+/* Colored Banners - Keep White Text */
+
+body.dark-theme .care-banner,
+body.dark-theme .dental-notice,
+body.dark-theme .research-banner,
+body.dark-theme .products-contact,
+body.dark-theme .products-contact-banner,
+body.dark-theme .sitemap-hero {
+    color: #ffffff;
+}
+
+body.dark-theme .care-banner h2,
+body.dark-theme .care-banner p,
+body.dark-theme .dental-notice h2,
+body.dark-theme .dental-notice p,
+body.dark-theme .research-banner h2,
+body.dark-theme .research-banner p,
+body.dark-theme .products-contact h2,
+body.dark-theme .products-contact p,
+body.dark-theme .products-contact-banner h2,
+body.dark-theme .products-contact-banner p,
+body.dark-theme .sitemap-hero h1,
+body.dark-theme .sitemap-hero p {
+    color: #ffffff;
+}
+
+/* Smooth Theme Transition */
+
+body,
+body * {
+    transition-property: background-color, color, border-color;
+    transition-duration: 0.25s;
+}
+
+
+.navbar-logo {
+    width: 35px;
+    height: 42px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 5px;
+}

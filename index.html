@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Belleville Dental</title>
+    <link rel="icon"
+      type="image/png"
+      href="images/navbar logo.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="container d-flex justify-content-between align-items-center">
+            <p class="mb-0">Welcome to Belleville Dental</p>
+
+            <div class="visitor-box">
+                Visitors: <span id="visitorCount">0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+
+            <!-- Website Logo -->
+            <a class="navbar-brand" href="index.html">
+                <img src="images/navbar logo.png" alt="Belleville Dental Logo" class="navbar-logo">
+                <span class="logo-name">Belleville<span>Dental</span></span>
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/professional-education.html">
+                            Professional Education
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/patient-education.html">
+                            Patient Education
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/research.html">Research</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/products.html">Products</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#"
+                            data-bs-toggle="dropdown">
+                            More
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="pages/gallery.html">Gallery</a></li>
+                            <li><a class="dropdown-item" href="pages/about.html">About Us</a></li>
+                            <li><a class="dropdown-item" href="pages/queries.html">Queries</a></li>
+                            <li><a class="dropdown-item" href="pages/contact.html">Contact Us</a></li>
+                            <li><a class="dropdown-item" href="pages/sitemap.html">Site Map</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+
+                    <!-- Dark / Light Theme Button -->
+                        <button class="btn theme-toggle-btn ms-lg-3"
+                        type="button" id="themeToggle">
+                        🌙 Dark Mode
+                        </button>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 hero-content">
+
+                    <span class="hero-label">WELCOME TO BELLEVILLE DENTAL</span>
+
+                    <h1>
+                        Your Smile Deserves
+                        <span>Special Care</span>
+                    </h1>
+
+                    <p>
+                        Discover everything you need to know about dental
+                        health, oral hygiene and keeping your smile healthy.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="pages/patient-education.html" class="btn btn-primary-custom">
+                            Explore Dental Care
+                        </a>
+
+                        <a href="pages/about.html" class="btn btn-outline-custom">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                    <div class="hero-features">
+                        <div>
+                            <strong>Healthy</strong>
+                            <small>Oral Care</small>
+                        </div>
+
+                        <div>
+                            <strong>Better</strong>
+                            <small>Knowledge</small>
+                        </div>
+
+                        <div>
+                            <strong>Happy</strong>
+                            <small>Smiles</small>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 hero-image">
+
+                    <!-- Replace this placeholder with your dental image -->
+                    <img src="images/home page.jpg"
+                        alt="Dental care and healthy smile">
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro-section section-padding">
+
+        <div class="container text-center">
+
+            <span class="section-label">ABOUT DENTAL HEALTH</span>
+
+            <h2 class="section-heading">
+                A Healthy Smile Starts With <span>Good Care</span>
+            </h2>
+
+            <p class="section-description">
+                Dental health is an important part of your overall health.
+                Proper brushing, flossing and regular dental checkups can
+                help prevent tooth decay and gum diseases.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Main Categories -->
+    <section class="categories-section section-padding">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="section-label">EXPLORE OUR WEBSITE</span>
+
+                <h2 class="section-heading">
+                    Everything About <span>Dental Care</span>
+                </h2>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Category 1 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="category-card">
+
+                        <div class="category-icon">🎓</div>
+
+                        <h4>Professional Education</h4>
+
+                        <p>
+                            Educational resources and learning materials
+                            for dental students and practitioners.
+                        </p>
+
+                        <a href="pages/professional-education.html">
+                            Explore More →
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Category 2 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="category-card">
+
+                        <div class="category-icon">🦷</div>
+
+                        <h4>Patient Education</h4>
+
+                        <p>
+                            Learn about oral hygiene, dental problems
+                            and preventive dental care.
+                        </p>
+
+                        <a href="pages/patient-education.html">
+                            Explore More →
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Category 3 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="category-card">
+
+                        <div class="category-icon">🔬</div>
+
+                        <h4>Dental Research</h4>
+
+                        <p>
+                            Explore dental research, useful documents
+                            and educational media.
+                        </p>
+
+                        <a href="pages/research.html">
+                            Explore More →
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Category 4 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="category-card">
+
+                        <div class="category-icon">🪥</div>
+
+                        <h4>Dental Products</h4>
+
+                        <p>
+                            Discover toothbrushes, toothpastes
+                            and other dental care products.
+                        </p>
+
+                        <a href="pages/products.html">
+                            Explore More →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Dental Care Banner -->
+    <section class="care-banner">
+
+        <div class="container text-center">
+
+            <h2>Take Care of Your Teeth Every Day</h2>
+
+            <p>
+                Small daily habits can make a big difference
+                in maintaining your oral health.
+            </p>
+
+            <a href="pages/patient-education.html" class="btn btn-light">
+                Learn Dental Tips
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+
+                    <h3 class="footer-logo">Belleville Dental</h3>
+
+                    <p>
+                        Your source for dental knowledge, oral health
+                        awareness and educational resources.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/gallery.html">Gallery</a></li>
+                        <li><a href="pages/sitemap.html">Site Map</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <h5>Contact Information</h5>
+
+                    <p>Email: info@bellevilledental.com</p>
+                    <p>Phone: +92 300 1234567</p>
+                    <p>Address: Karachi, Pakistan</p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="copyright">
+                <p class="mb-0">
+                    © 2026 Belleville Dental. All Rights Reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Scrolling Information Ticker -->
+    <div class="ticker-bar">
+
+        <div class="ticker-content" id="tickerContent">
+            Loading date, time and location...
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+
+    <script src="js/chatbot.js"></script>
+</body>
+</html>
